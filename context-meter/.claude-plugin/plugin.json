@@ -1,0 +1,7 @@
+{
+  "name": "context-meter",
+  "version": "0.1.0",
+  "description": "Barra amb el % de context usat: taronja des del 50 %, vermell des del 75 %.",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

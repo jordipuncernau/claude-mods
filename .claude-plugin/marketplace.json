@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "Jordi Puncernau" },
+  "plugins": [
+    {
+      "name": "context-meter",
+      "source": "./context-meter",
+      "description": "Barra amb el % de context usat: taronja des del 50 %, vermell des del 75 %."
+    }
+  ]
+}
